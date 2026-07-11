@@ -1,68 +1,496 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <title>Contact Us | Global Warming Awareness & Information Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact the Global Warming Awareness & Information Portal team with your questions and feedback.">
     <style>
         table,th,td{
-            border:1 solid;
+            border:1px solid white;
             padding:2px;
         }
-        .text_dir{
-            float:left;
+        table{
+            width:100%;
+            border-collapse:collapse;
         }
-        .p_dir{
-            float:right;
+        .menu{
+            background:purple;
+            color:white;
         }
-        a:link {
-            color : white;
+        .header{
+            text-align:center;
+        }
+        a:link{
+            color:white;
             background-color:transparent;
-            text-decoration:none ;
-
+            text-decoration:none;
         }
         a:visited{
             color:white;
-            background-color: transparent;
-            text-decoration: none;
+            background-color:transparent;
+            text-decoration:none;
         }
         a:active{
-            color : red;
-            background-color: transparent;
-            text-decoration: underline;
+            color:red;
+            background-color:transparent;
+            text-decoration:underline;
+        }
+        body{
+            margin:0;
+            font-family: Georgia, "Times New Roman", serif;
+            color:#222;
+            background:#f7faf9;
+            line-height:1.65;
+        }
+        .section{
+            max-width:1100px;
+            margin:0 auto;
+            padding:36px 20px;
+        }
+        .section-title{
+            text-align:center;
+            color:purple;
+            font-size:28px;
+            margin:0 0 8px;
+        }
+        .section-sub{
+            text-align:center;
+            color:#555;
+            margin:0 auto 28px;
+            max-width:640px;
+            font-style:italic;
+        }
+        .section-bar{
+            width:72px;
+            height:4px;
+            background:lightseagreen;
+            margin:0 auto 24px;
+            border:none;
+        }
+        .contact-layout{
+            width:100%;
+            border-collapse:separate;
+            border-spacing:20px;
+        }
+        .contact-layout td{
+            border:none;
+            background:#fff;
+            padding:28px 24px;
+            width:50%;
+            vertical-align:top;
+            box-shadow:0 2px 12px rgba(0,0,0,0.08);
+        }
+        .contact-layout h2{
+            color:purple;
+            margin:0 0 18px;
+            font-size:22px;
+        }
+        .contact-layout label{
+            display:block;
+            text-align:left;
+            margin-bottom:6px;
+            color:#333;
+            font-weight:bold;
+            font-size:15px;
+        }
+        .contact-layout .field{
+            margin-bottom:16px;
+        }
+        .contact-layout input[type="text"],
+        .contact-layout input[type="email"],
+        .contact-layout textarea{
+            width:100%;
+            padding:10px 12px;
+            border:1px solid #ccc;
+            box-sizing:border-box;
+            font-size:15px;
+            font-family:inherit;
+        }
+        .contact-layout input[type="text"]:focus,
+        .contact-layout input[type="email"]:focus,
+        .contact-layout textarea:focus{
+            outline:none;
+            border-color:lightseagreen;
+        }
+        .contact-layout input[type="submit"]{
+            background:purple;
+            color:white;
+            border:none;
+            padding:12px 28px;
+            font-size:16px;
+            font-weight:bold;
+            cursor:pointer;
+            width:100%;
+        }
+        .contact-layout input[type="submit"]:hover{
+            background:lightseagreen;
+        }
+        .info-block p{
+            margin:0 0 12px;
+            color:#444;
+            font-size:15px;
+        }
+        .info-block .name{
+            color:lightseagreen;
+            font-size:20px;
+            font-style:italic;
+            margin-bottom:14px;
+        }
+        .info-block address{
+            font-style:normal;
+            line-height:1.8;
+            color:#444;
+        }
+        .info-block a{
+            color:purple;
+            text-decoration:none;
+        }
+        .info-block a:visited{
+            color:purple;
+        }
+        .info-block a:hover{
+            color:lightseagreen;
+            text-decoration:underline;
+        }
+        .help-grid{
+            width:100%;
+            border-collapse:separate;
+            border-spacing:14px;
+        }
+        .help-grid td{
+            border:none;
+            background:#fff;
+            padding:20px;
+            width:33.33%;
+            vertical-align:top;
+            box-shadow:0 2px 10px rgba(0,0,0,0.06);
+            text-align:center;
+        }
+        .help-grid h3{
+            color:lightseagreen;
+            margin:0 0 8px;
+            font-size:18px;
+        }
+        .help-grid p{
+            margin:0;
+            color:#444;
+            font-size:14px;
+        }
+        .newsletter{
+            background:purple;
+            color:white;
+            padding:48px 20px;
+            text-align:center;
+        }
+        .newsletter h2{
+            margin:0 0 8px;
+            font-size:28px;
+        }
+        .newsletter p{
+            margin:0 auto 22px;
+            max-width:560px;
+            opacity:0.95;
+        }
+        .newsletter-form{
+            display:inline-block;
+            max-width:520px;
+            width:100%;
+        }
+        .newsletter-form input[type="email"]{
+            width:62%;
+            max-width:320px;
+            padding:12px 14px;
+            border:2px solid white;
+            font-size:15px;
+            box-sizing:border-box;
+            vertical-align:middle;
+        }
+        .newsletter-form input[type="submit"]{
+            width:34%;
+            max-width:160px;
+            padding:12px 14px;
+            background:lightseagreen;
+            color:white;
+            border:2px solid lightseagreen;
+            font-size:15px;
+            font-weight:bold;
+            cursor:pointer;
+            vertical-align:middle;
+        }
+        .newsletter-note{
+            display:block;
+            margin-top:14px;
+            font-size:13px;
+            opacity:0.85;
+        }
+        .site-footer{
+            background:#2d0a2d;
+            color:#eee;
+            padding:40px 20px 18px;
+        }
+        .footer-inner{
+            max-width:1100px;
+            margin:0 auto;
+        }
+        .footer-grid{
+            width:100%;
+            border-collapse:separate;
+        }
+        .footer-grid td{
+            border:none;
+            vertical-align:top;
+            padding:10px 16px;
+            width:33.33%;
+            color:#ddd;
+        }
+        .footer-grid h3{
+            color:lightseagreen;
+            margin:0 0 12px;
+            font-size:18px;
+        }
+        .footer-grid p{
+            margin:0 0 10px;
+            font-size:14px;
+            line-height:1.6;
+        }
+        .footer-grid ul{
+            list-style:none;
+            margin:0;
+            padding:0;
+        }
+        .footer-grid li{
+            margin-bottom:8px;
+        }
+        .footer-grid a{
+            color:#eee;
+            text-decoration:none;
+            font-size:14px;
+        }
+        .footer-grid a:visited{
+            color:#eee;
+        }
+        .footer-grid a:hover{
+            color:lightseagreen;
+            text-decoration:underline;
+        }
+        .footer-bottom{
+            border-top:1px solid rgba(255,255,255,0.15);
+            margin-top:28px;
+            padding-top:16px;
+            text-align:center;
+            font-size:13px;
+            color:#bbb;
+        }
+        @media screen and (max-width:768px){
+            .header h1{ font-size:24px; }
+            .header p{ font-size:14px; }
+            .contact-layout, .help-grid, .footer-grid{ display:block; }
+            .contact-layout td, .help-grid td, .footer-grid td{
+                display:block;
+                width:auto;
+                margin-bottom:14px;
+            }
+            .newsletter-form input[type="email"],
+            .newsletter-form input[type="submit"]{
+                width:100%;
+                max-width:100%;
+                margin:6px 0;
+                display:block;
+            }
+            .section-title, .newsletter h2{ font-size:22px; }
         }
     </style>
 </head>
-<table style = "width:100%">
-    <tr style="background-color: lightseagreen;">
-        <th colspan = "1"><img src="./image/fb.png"height="80px"width = "120px"></th>
-    
-        <th style = "color:white;text-align:center;"colspan = "3">MY  WEBSITE</th>
-        <th style = "text-align: right;color:white;"colspan="2"><lable>Wednesday, 1 May 2024 </lable><br><input type = "text"placeholder="Search here"></th>
-        </tr>
-        <tr style="background-color:purple;color:white;">
-           <td style="text-align:center;width:10%"><a href = "index.html">Home</a></td>
-            <td style="text-align:center;width:10%"><a href = "form.html">Form</a></td>
-            <td style="text-align:center;width:10%"><a href = "table.html">Table</a></td>
-            <td style="text-align:center;width:10%"><a href = "newsportal.html">News Portal</a></td>
-            <td style="text-align:center;width:10%"><a href = "image.html">Image</a></td>
-            <td style="text-align:center;width:10%"><a href = "contact.html
-                ">Contact</a></td>
-        </tr>
-</table>
-<form class="text_dir">
-<h2>Send us a message</h2>
-<lable>Name</lable><br>
-<input type = "text"><br>
-<lable>Email</lable><br>
-<input type = "text"><br>
-<lable>Message</lable><br>
-<textarea rows = "10" cols = "40"></textarea><br><br>
-<input type = "submit" value = "submit">
-</form>
-<p>
-    <br><br><br><br><br><br>
-    <h2 style = "text-align: right;">Contact Information</h2>
-    <h4 style = "text-align: right;"><i>Sathi Akter</i></h4>
-    <address style = "text-align: right;">Karnakathi,Barishal<br>sathi.cse8.bu@gmail.com<br>https://www.facebook.com/sathiakter87?mibextid=ZbWKwL<br>01732627604</address>
+<body>
+    <div class="header">
+        <h1>🌍 Global Warming Awareness & Information Portal</h1>
+        <p><i>Learn Today, Protect Tomorrow</i></p>
+    </div>
 
-</p>
+    <table style="width:100%">
+        <tr style="background-color: lightseagreen;">
+            <th colspan="1"><img src="./image/fb.png" alt="Facebook Logo" title="Facebook" height="80px" width="120px" loading="lazy" decoding="async"></th>
+            <th style="color:white;text-align:center;" colspan="3">MY  WEBSITE</th>
+            <th style="text-align: right;color:white;" colspan="2">
+                <label for="search" style="display:none;">Search Website</label>
+                <input id="search" type="search" placeholder="Search here" aria-label="Search Website">
+            </th>
+        </tr>
+        <tr class="menu">
+            <td style="text-align:center;width:10%"><a href="index.html">Home</a></td>
+            <td style="text-align:center;width:10%"><a href="form.html">Climate Survey</a></td>
+            <td style="text-align:center;width:10%"><a href="table.html">Climate Data</a></td>
+            <td style="text-align:center;width:10%"><a href="newsportal.html">Climate News</a></td>
+            <td style="text-align:center;width:10%"><a href="image.html">Environmental Gallery</a></td>
+            <td style="text-align:center;width:10%"><a href="contact.html">Contact Us</a></td>
+        </tr>
+        <tr>
+            <td colspan="6" style="text-align: center;padding:5px;"><h2>Contact Us</h2></td>
+        </tr>
+    </table>
+
+    <section class="section">
+        <h2 class="section-title">We Would Love to Hear From You</h2>
+        <p class="section-sub">Questions, feedback, or ideas about climate awareness? Send a message or reach us directly.</p>
+        <hr class="section-bar">
+
+        <table class="contact-layout">
+            <tr>
+                <td>
+                    <h2>Send Us a Message</h2>
+                    <form id="contact-form" action="/api/contact" method="post">
+                        <div class="field">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" placeholder="Your full name" required>
+                        </div>
+                        <div class="field">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="Your email address" required>
+                        </div>
+                        <div class="field">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="8" placeholder="Write your message here..." required></textarea>
+                        </div>
+                        <p id="contact-status" style="margin:0 0 12px;font-size:14px;"></p>
+                        <input type="submit" id="contact-submit" value="Send Message">
+                    </form>
+                </td>
+                <td class="info-block">
+                    <h2>Contact Information</h2>
+                    <p class="name">Sathi Akter</p>
+                    <address>
+                        Karnakathi, Barishal<br>
+                        Email: <a href="mailto:sathi.cse8.bu@gmail.com">sathi.cse8.bu@gmail.com</a><br>
+                        Phone: <a href="tel:01732627604">01732627604</a><br>
+                        Facebook: <a href="https://www.facebook.com/sathiakter87?mibextid=ZbWKwL" target="_blank" rel="noopener noreferrer">Sathi Akter</a>
+                    </address>
+                    <p style="margin-top:20px;">Thank you for visiting the Global Warming Awareness & Information Portal. Together we can learn today and protect tomorrow.</p>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+        <h2 class="section-title">How We Can Help</h2>
+        <p class="section-sub">Reach out for learning resources, collaboration, or general climate questions.</p>
+        <hr class="section-bar">
+        <table class="help-grid">
+            <tr>
+                <td>
+                    <h3>Student Support</h3>
+                    <p>Need help understanding climate topics for class projects? Ask us — we are happy to guide you.</p>
+                </td>
+                <td>
+                    <h3>Awareness Events</h3>
+                    <p>Planning a tree plantation or climate talk? Contact us to share ideas and resources.</p>
+                </td>
+                <td>
+                    <h3>Feedback</h3>
+                    <p>Suggest improvements for this portal so more people can learn about global warming.</p>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+        <h2>Stay Informed — Join Our Newsletter</h2>
+        <p>Get monthly updates on climate news, practical tips, and ways to take action for a healthier planet.</p>
+        <form class="newsletter-form" action="#" method="post" onsubmit="alert('Thank you for subscribing to our climate newsletter!'); return false;">
+            <label for="newsletter-email" style="display:none;">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Enter your email address" required aria-label="Email address">
+            <input type="submit" value="Subscribe">
+            <span class="newsletter-note">We respect your privacy. No spam — only meaningful climate updates.</span>
+        </form>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <table class="footer-grid">
+                <tr>
+                    <td>
+                        <h3>About the Portal</h3>
+                        <p>The Global Warming Awareness & Information Portal helps people understand climate change, its causes and effects, and practical solutions for a sustainable future.</p>
+                        <p><i>Learn Today, Protect Tomorrow</i></p>
+                    </td>
+                    <td>
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="form.html">Climate Survey</a></li>
+                            <li><a href="table.html">Climate Data</a></li>
+                            <li><a href="newsportal.html">Climate News</a></li>
+                            <li><a href="image.html">Environmental Gallery</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </td>
+                    <td>
+                        <h3>Get Involved</h3>
+                        <p>Share this portal with friends and family. Awareness is the first step toward real climate action.</p>
+                        <p>Email: <a href="mailto:info@globalwarmingawareness.com">info@globalwarmingawareness.com</a></p>
+                        <p><a href="#newsletter">Subscribe to Newsletter</a></p>
+                    </td>
+                </tr>
+            </table>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Global Warming Awareness & Information Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Always hit Express backend (works with Live Server too)
+        const API_BASE = "http://localhost:3000";
+
+        document.getElementById("contact-form").addEventListener("submit", async function (event) {
+            event.preventDefault();
+
+            const statusEl = document.getElementById("contact-status");
+            const submitBtn = document.getElementById("contact-submit");
+            const form = event.target;
+
+            statusEl.style.color = "purple";
+            statusEl.textContent = "Sending...";
+            submitBtn.disabled = true;
+
+            const data = {
+                name: form.name.value.trim(),
+                email: form.email.value.trim(),
+                message: form.message.value.trim(),
+            };
+
+            try {
+                const response = await fetch(API_BASE + "/api/contact", {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(data),
+                });
+
+                const text = await response.text();
+                let result = {};
+                try {
+                    result = text ? JSON.parse(text) : {};
+                } catch (e) {
+                    throw new Error("Server is not running. Open a terminal and run: npm start");
+                }
+
+                if (!response.ok || !result.success) {
+                    throw new Error(result.message || "Submission failed (status " + response.status + ")");
+                }
+
+                statusEl.style.color = "lightseagreen";
+                statusEl.textContent = "Thank you! Your message was sent successfully.";
+                form.reset();
+            } catch (error) {
+                statusEl.style.color = "red";
+                if (error.message && error.message.includes("Failed to fetch")) {
+                    statusEl.textContent = "Cannot reach backend. Run npm start (http://localhost:3000)";
+                } else {
+                    statusEl.textContent = error.message || "Could not send message.";
+                }
+            } finally {
+                submitBtn.disabled = false;
+            }
+        });
+    </script>
 </body>
 </html>

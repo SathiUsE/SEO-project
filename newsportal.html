@@ -1,71 +1,433 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <title>Climate News | Global Warming Awareness & Information Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Follow climate and environment news from leading Bangladeshi and international news portals.">
     <style>
         table,th,td{
-            border:1 solid;
+            border:1px solid white;
             padding:2px;
         }
-        .img_dir{
-            float:right;
-            padding:4px;
+        table{
+            width:100%;
+            border-collapse:collapse;
         }
-        a:link {
-            color : white;
+        .menu{
+            background:purple;
+            color:white;
+        }
+        .header{
+            text-align:center;
+        }
+        a:link{
+            color:white;
             background-color:transparent;
-            text-decoration:none ;
-
+            text-decoration:none;
         }
         a:visited{
             color:white;
-            background-color: transparent;
-            text-decoration: none;
+            background-color:transparent;
+            text-decoration:none;
         }
         a:active{
-            color : red;
-            background-color: transparent;
-            text-decoration: underline;
+            color:red;
+            background-color:transparent;
+            text-decoration:underline;
+        }
+        body{
+            margin:0;
+            font-family: Georgia, "Times New Roman", serif;
+            color:#222;
+            background:#f7faf9;
+            line-height:1.65;
+        }
+        .section{
+            max-width:1100px;
+            margin:0 auto;
+            padding:36px 20px;
+        }
+        .section-title{
+            text-align:center;
+            color:purple;
+            font-size:28px;
+            margin:0 0 8px;
+        }
+        .section-sub{
+            text-align:center;
+            color:#555;
+            margin:0 auto 28px;
+            max-width:640px;
+            font-style:italic;
+        }
+        .section-bar{
+            width:72px;
+            height:4px;
+            background:lightseagreen;
+            margin:0 auto 24px;
+            border:none;
+        }
+        .ticker{
+            background:lightseagreen;
+            color:white;
+            padding:10px 0;
+            overflow:hidden;
+        }
+        .ticker marquee{
+            color:white;
+        }
+        .ticker h3{
+            margin:0;
+            font-size:16px;
+            font-weight:normal;
+        }
+        .news-grid{
+            width:100%;
+            border-collapse:separate;
+            border-spacing:16px;
+        }
+        .news-grid td{
+            border:none;
+            background:#fff;
+            padding:16px;
+            width:25%;
+            text-align:center;
+            vertical-align:middle;
+            box-shadow:0 2px 10px rgba(0,0,0,0.06);
+            transition:transform 0.2s ease;
+        }
+        .news-grid td:hover{
+            transform:translateY(-4px);
+        }
+        .news-grid img{
+            max-width:100%;
+            height:100px;
+            width:auto;
+            object-fit:contain;
+            display:block;
+            margin:0 auto 12px;
+        }
+        .news-grid a{
+            color:purple;
+            font-weight:bold;
+            font-size:14px;
+            text-decoration:none;
+        }
+        .news-grid a:visited{
+            color:purple;
+        }
+        .news-grid a:hover{
+            color:lightseagreen;
+            text-decoration:underline;
+        }
+        .highlights{
+            width:100%;
+            border-collapse:separate;
+            border-spacing:14px;
+        }
+        .highlights td{
+            border:none;
+            background:#fff;
+            padding:22px 18px;
+            width:33.33%;
+            vertical-align:top;
+            box-shadow:0 2px 10px rgba(0,0,0,0.06);
+        }
+        .highlights h3{
+            color:lightseagreen;
+            margin:0 0 10px;
+            font-size:18px;
+        }
+        .highlights p{
+            margin:0;
+            color:#444;
+            font-size:14px;
+        }
+        .newsletter{
+            background:purple;
+            color:white;
+            padding:48px 20px;
+            text-align:center;
+        }
+        .newsletter h2{
+            margin:0 0 8px;
+            font-size:28px;
+        }
+        .newsletter p{
+            margin:0 auto 22px;
+            max-width:560px;
+            opacity:0.95;
+        }
+        .newsletter-form{
+            display:inline-block;
+            max-width:520px;
+            width:100%;
+        }
+        .newsletter-form input[type="email"]{
+            width:62%;
+            max-width:320px;
+            padding:12px 14px;
+            border:2px solid white;
+            font-size:15px;
+            box-sizing:border-box;
+            vertical-align:middle;
+        }
+        .newsletter-form input[type="submit"]{
+            width:34%;
+            max-width:160px;
+            padding:12px 14px;
+            background:lightseagreen;
+            color:white;
+            border:2px solid lightseagreen;
+            font-size:15px;
+            font-weight:bold;
+            cursor:pointer;
+            vertical-align:middle;
+        }
+        .newsletter-note{
+            display:block;
+            margin-top:14px;
+            font-size:13px;
+            opacity:0.85;
+        }
+        .site-footer{
+            background:#2d0a2d;
+            color:#eee;
+            padding:40px 20px 18px;
+        }
+        .footer-inner{
+            max-width:1100px;
+            margin:0 auto;
+        }
+        .footer-grid{
+            width:100%;
+            border-collapse:separate;
+        }
+        .footer-grid td{
+            border:none;
+            vertical-align:top;
+            padding:10px 16px;
+            width:33.33%;
+            color:#ddd;
+        }
+        .footer-grid h3{
+            color:lightseagreen;
+            margin:0 0 12px;
+            font-size:18px;
+        }
+        .footer-grid p{
+            margin:0 0 10px;
+            font-size:14px;
+            line-height:1.6;
+        }
+        .footer-grid ul{
+            list-style:none;
+            margin:0;
+            padding:0;
+        }
+        .footer-grid li{
+            margin-bottom:8px;
+        }
+        .footer-grid a{
+            color:#eee;
+            text-decoration:none;
+            font-size:14px;
+        }
+        .footer-grid a:visited{
+            color:#eee;
+        }
+        .footer-grid a:hover{
+            color:lightseagreen;
+            text-decoration:underline;
+        }
+        .footer-bottom{
+            border-top:1px solid rgba(255,255,255,0.15);
+            margin-top:28px;
+            padding-top:16px;
+            text-align:center;
+            font-size:13px;
+            color:#bbb;
+        }
+        @media screen and (max-width:768px){
+            .header h1{ font-size:24px; }
+            .header p{ font-size:14px; }
+            .news-grid, .highlights, .footer-grid{ display:block; }
+            .news-grid td, .highlights td, .footer-grid td{
+                display:block;
+                width:auto;
+                margin-bottom:14px;
+            }
+            .newsletter-form input[type="email"],
+            .newsletter-form input[type="submit"]{
+                width:100%;
+                max-width:100%;
+                margin:6px 0;
+                display:block;
+            }
+            .section-title, .newsletter h2{ font-size:22px; }
         }
     </style>
 </head>
-<table style = "width:100%">
-    <tr style="background-color: lightseagreen;">
-        <th colspan = "1"><img src="./image/fb.png"height="80px"width = "120px"></th>
-    
-        <th style = "color:white;text-align:center;"colspan = "3">MY  WEBSITE</th>
-        <th style = "text-align: right;color:white;"colspan="2"><lable>Wednesday, 1 May 2024 </lable><br><input type = "text"placeholder="Search here"></th>
-        </tr>
-        <tr style="background-color:purple;color:white;">
-           <td style="text-align:center;width:10%"><a href = "index.html">Home</a></td>
-            <td style="text-align:center;width:10%"><a href = "form.html">Form</a></td>
-            <td style="text-align:center;width:10%"><a href = "table.html">Table</a></td>
-            <td style="text-align:center;width:10%"><a href = "newsportal.html">News Portal</a></td>
-            <td style="text-align:center;width:10%"><a href = "image.html">Image</a></td>
-            <td style="text-align:center;width:10%"><a href = "contact.html
-                ">Contact</a></td>
-        </tr>
-</table>
+<body>
+    <div class="header">
+        <h1>🌍 Global Warming Awareness & Information Portal</h1>
+        <p><i>Learn Today, Protect Tomorrow</i></p>
+    </div>
 
-<marquee behavior="scroll" direction="right"><h3 style = "color:red;text-align:left;"><i>All news is in a single page</i></h3></marquee>
-<table style = "background-color:gray;width:100%">
-<tr style = "80px;width:120px;">
-    <td><a href = "https://www.prothomalo.com/photo"><img src = "./image/prothom_alo.png"height = "130px"width="330px"></a></td>
-    <td><a href = "https://www.thedailystar.net/multimedia/photo"><img src = "./image/daily_star.png"height = "130px"width="330px"></a></td>
-    <td><a href = "https://mzamin.com/"><img src = "./image/manob_jomin.png"height = "130px"width="330px"></a></td>
-    <td><a href = "http://www.amardesh.com/"><img src = "./image/amar_desh.png"height ="130px"width = "330px"> </a></td>
-</tr>
-<tr style = "80px;width:120px;">
-    <td><a href = "https://bangla.bdnews24.com/gallery"><img src = "./image/bd_news.png"height = "130px"width="330px"></a></td>
-    <td><a href = "https://www.jugantor.com/photo-gallery"><img src = "./image/jugantor.png"height = "130px"width="330px"></a></td>
-    <td><a href = "https://mzamin.com/"><img src = "./image/manob_jomin.png"height = "130px"width="330px"></a></td>
-    <td><a href = "https://www.kalerkantho.com/"><img src = "./image/kaler_kantho.png"height ="130px"width = "330px"> </a></td>
-</tr>
-<tr style = "80px;width:120px;">
-<td><a href = "https://www.prothomalo.com/photo"><img src = "./image/prothom_alo.png"height = "130px"width="330px"></a></td>
-    <td><a href = "https://www.thedailystar.net/multimedia/photo"><img src = "./image/daily_star.png"height = "130px"width="330px"></a></td>
-    <td><a href = "https://mzamin.com/"><img src = "./image/manob_jomin.png"height = "130px"width="330px"></a></td>
-    <td><a href = "http://www.amardesh.com/"><img src = "./image/amar_desh.png"height ="130px"width = "330px"> </a></td>
-    </tr>
-</table>
+    <table style="width:100%">
+        <tr style="background-color: lightseagreen;">
+            <th colspan="1"><img src="./image/fb.png" alt="Facebook Logo" title="Facebook" height="80px" width="120px" loading="lazy" decoding="async"></th>
+            <th style="color:white;text-align:center;" colspan="3">MY  WEBSITE</th>
+            <th style="text-align: right;color:white;" colspan="2">
+                <label for="search" style="display:none;">Search Website</label>
+                <input id="search" type="search" placeholder="Search here" aria-label="Search Website">
+            </th>
+        </tr>
+        <tr class="menu">
+            <td style="text-align:center;width:10%"><a href="index.html">Home</a></td>
+            <td style="text-align:center;width:10%"><a href="form.html">Climate Survey</a></td>
+            <td style="text-align:center;width:10%"><a href="table.html">Climate Data</a></td>
+            <td style="text-align:center;width:10%"><a href="newsportal.html">Climate News</a></td>
+            <td style="text-align:center;width:10%"><a href="image.html">Environmental Gallery</a></td>
+            <td style="text-align:center;width:10%"><a href="contact.html">Contact Us</a></td>
+        </tr>
+        <tr>
+            <td colspan="6" style="text-align: center;padding:5px;"><h2>Climate News</h2></td>
+        </tr>
+    </table>
+
+    <div class="ticker">
+        <marquee behavior="scroll" direction="left">
+            <h3><i>All climate & environment news links are available on this single page — stay informed, take action.</i></h3>
+        </marquee>
+    </div>
+
+    <section class="section">
+        <h2 class="section-title">Trusted News Portals</h2>
+        <p class="section-sub">Click any logo to visit leading news sources covering climate, environment, and sustainability.</p>
+        <hr class="section-bar">
+
+        <table class="news-grid">
+            <tr>
+                <td>
+                    <a href="https://www.prothomalo.com/photo" target="_blank" rel="noopener noreferrer">
+                        <img src="./image/prothom_alo.png" alt="Prothom Alo" height="130" width="330" loading="lazy" decoding="async">
+                        Prothom Alo
+                    </a>
+                </td>
+                <td>
+                    <a href="https://www.thedailystar.net/multimedia/photo" target="_blank" rel="noopener noreferrer">
+                        <img src="./image/daily_star.png" alt="The Daily Star" height="130" width="330" loading="lazy" decoding="async">
+                        The Daily Star
+                    </a>
+                </td>
+                <td>
+                    <a href="https://mzamin.com/" target="_blank" rel="noopener noreferrer">
+                        <img src="./image/manob_jomin.png" alt="Manab Zamin" height="130" width="330" loading="lazy" decoding="async">
+                        Manab Zamin
+                    </a>
+                </td>
+                <td>
+                    <a href="http://www.amardesh.com/" target="_blank" rel="noopener noreferrer">
+                        <img src="./image/amar_desh.png" alt="Amar Desh" height="130" width="330" loading="lazy" decoding="async">
+                        Amar Desh
+                    </a>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <a href="https://bangla.bdnews24.com/gallery" target="_blank" rel="noopener noreferrer">
+                        <img src="./image/bd_news.png" alt="bdnews24" height="130" width="330" loading="lazy" decoding="async">
+                        bdnews24
+                    </a>
+                </td>
+                <td>
+                    <a href="https://www.jugantor.com/photo-gallery" target="_blank" rel="noopener noreferrer">
+                        <img src="./image/jugantor.png" alt="Jugantor" height="130" width="330" loading="lazy" decoding="async">
+                        Jugantor
+                    </a>
+                </td>
+                <td>
+                    <a href="https://www.kalerkantho.com/" target="_blank" rel="noopener noreferrer">
+                        <img src="./image/kaler_kantho.png" alt="Kaler Kantho" height="130" width="330" loading="lazy" decoding="async">
+                        Kaler Kantho
+                    </a>
+                </td>
+                <td>
+                    <a href="https://www.prothomalo.com/photo" target="_blank" rel="noopener noreferrer">
+                        <img src="./image/prothom_alo2.png" alt="Prothom Alo Photo" height="130" width="330" loading="lazy" decoding="async">
+                        Prothom Alo Photos
+                    </a>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+        <h2 class="section-title">Why Follow Climate News?</h2>
+        <p class="section-sub">Staying informed helps you understand risks and support smarter climate decisions.</p>
+        <hr class="section-bar">
+        <table class="highlights">
+            <tr>
+                <td>
+                    <h3>Local Impact</h3>
+                    <p>Learn how floods, heatwaves, and air pollution affect Bangladesh and nearby communities every year.</p>
+                </td>
+                <td>
+                    <h3>Global Context</h3>
+                    <p>Track international climate talks, renewable energy progress, and scientific findings on global warming.</p>
+                </td>
+                <td>
+                    <h3>Take Action</h3>
+                    <p>News awareness inspires personal habits, community projects, and support for green policies.</p>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+        <h2>Stay Informed — Join Our Newsletter</h2>
+        <p>Get monthly updates on climate news, practical tips, and ways to take action for a healthier planet.</p>
+        <form class="newsletter-form" action="#" method="post" onsubmit="alert('Thank you for subscribing to our climate newsletter!'); return false;">
+            <label for="newsletter-email" style="display:none;">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Enter your email address" required aria-label="Email address">
+            <input type="submit" value="Subscribe">
+            <span class="newsletter-note">We respect your privacy. No spam — only meaningful climate updates.</span>
+        </form>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <table class="footer-grid">
+                <tr>
+                    <td>
+                        <h3>About the Portal</h3>
+                        <p>The Global Warming Awareness & Information Portal helps people understand climate change, its causes and effects, and practical solutions for a sustainable future.</p>
+                        <p><i>Learn Today, Protect Tomorrow</i></p>
+                    </td>
+                    <td>
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="form.html">Climate Survey</a></li>
+                            <li><a href="table.html">Climate Data</a></li>
+                            <li><a href="newsportal.html">Climate News</a></li>
+                            <li><a href="image.html">Environmental Gallery</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </td>
+                    <td>
+                        <h3>Get Involved</h3>
+                        <p>Share this portal with friends and family. Awareness is the first step toward real climate action.</p>
+                        <p>Email: <a href="mailto:info@globalwarmingawareness.com">info@globalwarmingawareness.com</a></p>
+                        <p><a href="#newsletter">Subscribe to Newsletter</a></p>
+                    </td>
+                </tr>
+            </table>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Global Warming Awareness & Information Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>

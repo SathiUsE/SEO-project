@@ -1,83 +1,463 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <title>Climate Data | Global Warming Awareness & Information Portal</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore climate data tables on temperature rise, CO2 emissions, and environmental indicators.">
     <style>
         table,th,td{
-            border:1 solid;
+            border:1px solid white;
             padding:2px;
         }
-        .img_dir{
-            float:right;
-            padding:4px;
+        table{
+            width:100%;
+            border-collapse:collapse;
         }
-        a:link {
-            color : white;
+        .menu{
+            background:purple;
+            color:white;
+        }
+        .header{
+            text-align:center;
+        }
+        a:link{
+            color:white;
             background-color:transparent;
-            text-decoration:none ;
-
+            text-decoration:none;
         }
         a:visited{
             color:white;
-            background-color: transparent;
-            text-decoration: none;
+            background-color:transparent;
+            text-decoration:none;
         }
         a:active{
-            color : red;
-            background-color: transparent;
-            text-decoration: underline;
+            color:red;
+            background-color:transparent;
+            text-decoration:underline;
+        }
+        body{
+            margin:0;
+            font-family: Georgia, "Times New Roman", serif;
+            color:#222;
+            background:#f7faf9;
+            line-height:1.65;
+        }
+        .section{
+            max-width:1100px;
+            margin:0 auto;
+            padding:36px 20px;
+        }
+        .section-title{
+            text-align:center;
+            color:purple;
+            font-size:28px;
+            margin:0 0 8px;
+        }
+        .section-sub{
+            text-align:center;
+            color:#555;
+            margin:0 auto 28px;
+            max-width:640px;
+            font-style:italic;
+        }
+        .section-bar{
+            width:72px;
+            height:4px;
+            background:lightseagreen;
+            margin:0 auto 24px;
+            border:none;
+        }
+        .data-table{
+            width:100%;
+            border-collapse:collapse;
+            background:#fff;
+            box-shadow:0 2px 12px rgba(0,0,0,0.08);
+            margin-bottom:28px;
+        }
+        .data-table th,
+        .data-table td{
+            border:1px solid #ddd;
+            padding:12px 14px;
+            text-align:center;
+            font-size:15px;
+        }
+        .data-table th{
+            background:purple;
+            color:white;
+            font-weight:bold;
+        }
+        .data-table tr:nth-child(even) td{
+            background:#f0fafa;
+        }
+        .data-table tr:hover td{
+            background:#e0f5f3;
+        }
+        .merged-cell{
+            background:#e8e8e8 !important;
+            vertical-align:middle;
+            font-weight:bold;
+            color:purple;
+        }
+        .note{
+            text-align:center;
+            color:#666;
+            font-size:14px;
+            margin-top:8px;
+        }
+        .stat-grid{
+            width:100%;
+            border-collapse:separate;
+            border-spacing:14px;
+        }
+        .stat-grid td{
+            border:none;
+            background:#fff;
+            padding:22px 18px;
+            width:33.33%;
+            text-align:center;
+            box-shadow:0 2px 10px rgba(0,0,0,0.06);
+        }
+        .stat-grid .num{
+            display:block;
+            font-size:32px;
+            color:lightseagreen;
+            font-weight:bold;
+            margin-bottom:6px;
+        }
+        .stat-grid p{
+            margin:0;
+            color:#444;
+            font-size:14px;
+        }
+        .newsletter{
+            background:purple;
+            color:white;
+            padding:48px 20px;
+            text-align:center;
+        }
+        .newsletter h2{
+            margin:0 0 8px;
+            font-size:28px;
+        }
+        .newsletter p{
+            margin:0 auto 22px;
+            max-width:560px;
+            opacity:0.95;
+        }
+        .newsletter-form{
+            display:inline-block;
+            max-width:520px;
+            width:100%;
+        }
+        .newsletter-form input[type="email"]{
+            width:62%;
+            max-width:320px;
+            padding:12px 14px;
+            border:2px solid white;
+            font-size:15px;
+            box-sizing:border-box;
+            vertical-align:middle;
+        }
+        .newsletter-form input[type="submit"]{
+            width:34%;
+            max-width:160px;
+            padding:12px 14px;
+            background:lightseagreen;
+            color:white;
+            border:2px solid lightseagreen;
+            font-size:15px;
+            font-weight:bold;
+            cursor:pointer;
+            vertical-align:middle;
+        }
+        .newsletter-note{
+            display:block;
+            margin-top:14px;
+            font-size:13px;
+            opacity:0.85;
+        }
+        .site-footer{
+            background:#2d0a2d;
+            color:#eee;
+            padding:40px 20px 18px;
+        }
+        .footer-inner{
+            max-width:1100px;
+            margin:0 auto;
+        }
+        .footer-grid{
+            width:100%;
+            border-collapse:separate;
+        }
+        .footer-grid td{
+            border:none;
+            vertical-align:top;
+            padding:10px 16px;
+            width:33.33%;
+            color:#ddd;
+        }
+        .footer-grid h3{
+            color:lightseagreen;
+            margin:0 0 12px;
+            font-size:18px;
+        }
+        .footer-grid p{
+            margin:0 0 10px;
+            font-size:14px;
+            line-height:1.6;
+        }
+        .footer-grid ul{
+            list-style:none;
+            margin:0;
+            padding:0;
+        }
+        .footer-grid li{
+            margin-bottom:8px;
+        }
+        .footer-grid a{
+            color:#eee;
+            text-decoration:none;
+            font-size:14px;
+        }
+        .footer-grid a:visited{
+            color:#eee;
+        }
+        .footer-grid a:hover{
+            color:lightseagreen;
+            text-decoration:underline;
+        }
+        .footer-bottom{
+            border-top:1px solid rgba(255,255,255,0.15);
+            margin-top:28px;
+            padding-top:16px;
+            text-align:center;
+            font-size:13px;
+            color:#bbb;
+        }
+        @media screen and (max-width:768px){
+            .header h1{ font-size:24px; }
+            .header p{ font-size:14px; }
+            .stat-grid, .footer-grid{ display:block; }
+            .stat-grid td, .footer-grid td{
+                display:block;
+                width:auto;
+                margin-bottom:14px;
+            }
+            .data-table{ font-size:13px; }
+            .data-table th, .data-table td{ padding:8px; }
+            .newsletter-form input[type="email"],
+            .newsletter-form input[type="submit"]{
+                width:100%;
+                max-width:100%;
+                margin:6px 0;
+                display:block;
+            }
+            .section-title, .newsletter h2{ font-size:22px; }
         }
     </style>
 </head>
-<table style = "width:100%">
-    <tr style="background-color: lightseagreen;">
-        <th colspan = "1"><img src="./image/fb.png"height="80px"width = "120px"></th>
-    
-        <th style = "color:white;text-align:center;"colspan = "3">MY  WEBSITE</th>
-        <th style = "text-align: right;color:white;"colspan="2"><lable>Wednesday, 1 May 2024 </lable><br><input type = "text"placeholder="Search here"></th>
+<body>
+    <div class="header">
+        <h1>🌍 Global Warming Awareness & Information Portal</h1>
+        <p><i>Learn Today, Protect Tomorrow</i></p>
+    </div>
+
+    <table style="width:100%">
+        <tr style="background-color: lightseagreen;">
+            <th colspan="1"><img src="./image/fb.png" alt="Facebook Logo" title="Facebook" height="80px" width="120px" loading="lazy" decoding="async"></th>
+            <th style="color:white;text-align:center;" colspan="3">MY  WEBSITE</th>
+            <th style="text-align: right;color:white;" colspan="2">
+                <label for="search" style="display:none;">Search Website</label>
+                <input id="search" type="search" placeholder="Search here" aria-label="Search Website">
+            </th>
         </tr>
-        <tr style="background-color:purple;color:white;">
-           <td style="text-align:center;width:10%"><a href = "index.html">Home</a></td>
-            <td style="text-align:center;width:10%"><a href = "form.html">Form</a></td>
-            <td style="text-align:center;width:10%"><a href = "table.html">Table</a></td>
-            <td style="text-align:center;width:10%"><a href = "newsportal.html">News Portal</a></td>
-            <td style="text-align:center;width:10%"><a href = "image.html">Image</a></td>
-            <td style="text-align:center;width:10%"><a href = "contact.html">Contact</a></td>
+        <tr class="menu">
+            <td style="text-align:center;width:10%"><a href="index.html">Home</a></td>
+            <td style="text-align:center;width:10%"><a href="form.html">Climate Survey</a></td>
+            <td style="text-align:center;width:10%"><a href="table.html">Climate Data</a></td>
+            <td style="text-align:center;width:10%"><a href="newsportal.html">Climate News</a></td>
+            <td style="text-align:center;width:10%"><a href="image.html">Environmental Gallery</a></td>
+            <td style="text-align:center;width:10%"><a href="contact.html">Contact Us</a></td>
         </tr>
-</table>
-<p style = "text-align:center">This is a sample table</p>
-<table style = "border:1 solid black;width:100%">
-<tr style = "background-color:rgb(238, 144, 144) ;height:50px;width:70px;">
-    <th>Title1</th>
-    <th>Title2</th>
-    <th>Title3</th>
-    <th>Title4</th>
-    <th>Title5</th>
-</tr>
-<tr style="background-color:rgb(119, 146, 153) ;height:50px;width:70px;">
-<td>cell11</td>
-<td>cell12</td>
-<td>cell13</td>
-<td>cell14</td>
-<td>cell15</td>
-</tr>
-<tr style = "height:70px;width:100px;">
-    <td style="background-color:rgb(119, 146, 153) ;">cell21</td>
-    <td style="background-color:rgb(119, 146, 153) ;">cell22</td>
-    <td colspan = "2" rowspan = "2" style="background-color:rgb(211, 211, 211);text-align:center;">cell23</td>
-    <td style="background-color:rgb(119, 146, 153) ;">cell25</td>
-</tr>
-<tr style = "height:70px;width:100px;">
-    <td style="background-color:rgb(119, 146, 153) ;">cell31</td>
-    <td style="background-color:rgb(119, 146, 153) ;">cell32</td>
-    <td style="background-color:rgb(119, 146, 153) ;">cell35</td>
-</tr>
-<tr style="background-color:rgb(119, 146, 153) ;height:70px;width:100px;">
-<td>cell41</td>
-<td>cell42</td>
-<td>cell43</td>
-<td>cell44</td>
-<td>cell45</td>
-</tr>
-</table>
+        <tr>
+            <td colspan="6" style="text-align: center;padding:5px;"><h2>Climate Data</h2></td>
+        </tr>
+    </table>
+
+    <section class="section">
+        <h2 class="section-title">Key Climate Indicators</h2>
+        <p class="section-sub">Sample data highlighting the urgency of global warming and environmental change.</p>
+        <hr class="section-bar">
+
+        <table class="stat-grid">
+            <tr>
+                <td>
+                    <span class="num">1.1°C</span>
+                    <p>Approximate rise in global average temperature since pre-industrial times</p>
+                </td>
+                <td>
+                    <span class="num">420+</span>
+                    <p>Parts per million (ppm) of CO<sub>2</sub> currently in the atmosphere</p>
+                </td>
+                <td>
+                    <span class="num">3.7 mm</span>
+                    <p>Average annual rise in global sea level in recent decades</p>
+                </td>
+            </tr>
+        </table>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+        <h2 class="section-title">Global Temperature & Emissions Overview</h2>
+        <p class="section-sub">Compare yearly trends in temperature anomaly and carbon emissions.</p>
+        <hr class="section-bar">
+
+        <table class="data-table">
+            <tr>
+                <th>Year</th>
+                <th>Temp. Anomaly (°C)</th>
+                <th>CO<sub>2</sub> (ppm)</th>
+                <th>Sea Level Rise (mm)</th>
+                <th>Risk Level</th>
+            </tr>
+            <tr>
+                <td>2000</td>
+                <td>+0.42</td>
+                <td>369</td>
+                <td>+20</td>
+                <td>Moderate</td>
+            </tr>
+            <tr>
+                <td>2005</td>
+                <td>+0.54</td>
+                <td>380</td>
+                <td>+35</td>
+                <td>Moderate</td>
+            </tr>
+            <tr>
+                <td>2010</td>
+                <td>+0.66</td>
+                <td>390</td>
+                <td>+50</td>
+                <td>High</td>
+            </tr>
+            <tr>
+                <td>2015</td>
+                <td>+0.90</td>
+                <td>401</td>
+                <td>+70</td>
+                <td>High</td>
+            </tr>
+            <tr>
+                <td>2020</td>
+                <td>+1.02</td>
+                <td>414</td>
+                <td>+95</td>
+                <td>Very High</td>
+            </tr>
+            <tr>
+                <td>2024</td>
+                <td>+1.20</td>
+                <td>422</td>
+                <td>+110</td>
+                <td>Critical</td>
+            </tr>
+        </table>
+        <p class="note">Note: Figures are illustrative sample values for educational awareness purposes.</p>
+    </section>
+
+    <section class="section" style="padding-top:0;">
+        <h2 class="section-title">Regional Impact Summary</h2>
+        <p class="section-sub">A structured table showing how climate change affects different regions — including merged cells for shared impacts.</p>
+        <hr class="section-bar">
+
+        <table class="data-table">
+            <tr>
+                <th>Region</th>
+                <th>Main Threat</th>
+                <th>Impact Area</th>
+                <th>Priority Action</th>
+                <th>Status</th>
+            </tr>
+            <tr>
+                <td>Coastal Areas</td>
+                <td>Sea Level Rise</td>
+                <td>Homes & Livelihoods</td>
+                <td>Coastal Protection</td>
+                <td>Urgent</td>
+            </tr>
+            <tr>
+                <td>South Asia</td>
+                <td>Heatwaves</td>
+                <td rowspan="2" colspan="2" class="merged-cell">Shared Focus: Early Warning Systems & Public Health Preparedness</td>
+                <td>High</td>
+            </tr>
+            <tr>
+                <td>Africa</td>
+                <td>Drought</td>
+                <td>High</td>
+            </tr>
+            <tr>
+                <td>Polar Regions</td>
+                <td>Ice Melt</td>
+                <td>Ecosystems</td>
+                <td>Emission Cuts</td>
+                <td>Critical</td>
+            </tr>
+            <tr>
+                <td>Global Forests</td>
+                <td>Deforestation</td>
+                <td>Biodiversity</td>
+                <td>Reforestation</td>
+                <td>Urgent</td>
+            </tr>
+        </table>
+        <p class="note">This table demonstrates rowspan and colspan for combined regional climate priorities.</p>
+    </section>
+
+    <section class="newsletter" id="newsletter">
+        <h2>Stay Informed — Join Our Newsletter</h2>
+        <p>Get monthly updates on climate news, practical tips, and ways to take action for a healthier planet.</p>
+        <form class="newsletter-form" action="#" method="post" onsubmit="alert('Thank you for subscribing to our climate newsletter!'); return false;">
+            <label for="newsletter-email" style="display:none;">Email address</label>
+            <input type="email" id="newsletter-email" name="email" placeholder="Enter your email address" required aria-label="Email address">
+            <input type="submit" value="Subscribe">
+            <span class="newsletter-note">We respect your privacy. No spam — only meaningful climate updates.</span>
+        </form>
+    </section>
+
+    <footer class="site-footer">
+        <div class="footer-inner">
+            <table class="footer-grid">
+                <tr>
+                    <td>
+                        <h3>About the Portal</h3>
+                        <p>The Global Warming Awareness & Information Portal helps people understand climate change, its causes and effects, and practical solutions for a sustainable future.</p>
+                        <p><i>Learn Today, Protect Tomorrow</i></p>
+                    </td>
+                    <td>
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="form.html">Climate Survey</a></li>
+                            <li><a href="table.html">Climate Data</a></li>
+                            <li><a href="newsportal.html">Climate News</a></li>
+                            <li><a href="image.html">Environmental Gallery</a></li>
+                            <li><a href="contact.html">Contact Us</a></li>
+                        </ul>
+                    </td>
+                    <td>
+                        <h3>Get Involved</h3>
+                        <p>Share this portal with friends and family. Awareness is the first step toward real climate action.</p>
+                        <p>Email: <a href="mailto:info@globalwarmingawareness.com">info@globalwarmingawareness.com</a></p>
+                        <p><a href="#newsletter">Subscribe to Newsletter</a></p>
+                    </td>
+                </tr>
+            </table>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Global Warming Awareness & Information Portal. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>

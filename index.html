@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -78,6 +77,314 @@
         max-width:220px;
     }
 
+    /* ===== New page sections (navbar & banner unchanged) ===== */
+    body{
+        margin:0;
+        font-family: Georgia, "Times New Roman", serif;
+        color:#222;
+        background:#f7faf9;
+        line-height:1.65;
+    }
+
+    .clearfix{
+        clear:both;
+    }
+
+    .intro-wrap{
+        padding:10px 18px 24px;
+        overflow:hidden;
+    }
+
+    .intro-wrap p{
+        text-align:justify;
+        margin:0;
+    }
+
+    .section{
+        max-width:1100px;
+        margin:0 auto;
+        padding:36px 20px;
+    }
+
+    .section-title{
+        text-align:center;
+        color:purple;
+        font-size:28px;
+        margin:0 0 8px;
+    }
+
+    .section-sub{
+        text-align:center;
+        color:#555;
+        margin:0 auto 28px;
+        max-width:640px;
+        font-style:italic;
+    }
+
+    .section-bar{
+        width:72px;
+        height:4px;
+        background:lightseagreen;
+        margin:0 auto 24px;
+        border:none;
+    }
+
+    .feature-grid{
+        width:100%;
+        border-collapse:separate;
+        border-spacing:16px;
+    }
+
+    .feature-grid td{
+        border:none;
+        background:#fff;
+        vertical-align:top;
+        padding:22px 18px;
+        width:33.33%;
+        box-shadow:0 2px 10px rgba(0,0,0,0.06);
+    }
+
+    .feature-grid h3{
+        color:lightseagreen;
+        margin:0 0 10px;
+        font-size:20px;
+    }
+
+    .feature-grid p{
+        margin:0;
+        color:#444;
+        font-size:15px;
+    }
+
+    .feature-grid img{
+        display:block;
+        width:100%;
+        max-height:160px;
+        object-fit:cover;
+        margin-bottom:14px;
+    }
+
+    .band{
+        background:lightseagreen;
+        color:white;
+        padding:40px 20px;
+        text-align:center;
+    }
+
+    .band h2{
+        margin:0 0 10px;
+        font-size:28px;
+    }
+
+    .band p{
+        margin:0 auto 22px;
+        max-width:700px;
+        opacity:0.95;
+    }
+
+    .band a.cta{
+        display:inline-block;
+        background:purple;
+        color:white;
+        padding:12px 28px;
+        margin:4px 6px;
+        text-decoration:none;
+        font-weight:bold;
+    }
+
+    .band a.cta:visited{
+        color:white;
+    }
+
+    .action-list{
+        width:100%;
+        border-collapse:separate;
+        border-spacing:14px;
+    }
+
+    .action-list td{
+        border:none;
+        background:#fff;
+        padding:18px 16px;
+        width:50%;
+        box-shadow:0 2px 10px rgba(0,0,0,0.06);
+    }
+
+    .action-list h3{
+        color:purple;
+        margin:0 0 8px;
+        font-size:18px;
+    }
+
+    .action-list p{
+        margin:0;
+        color:#444;
+        font-size:15px;
+    }
+
+    .explore-grid{
+        width:100%;
+        border-collapse:separate;
+        border-spacing:14px;
+        text-align:center;
+    }
+
+    .explore-grid td{
+        border:none;
+        background:#fff;
+        padding:16px;
+        box-shadow:0 2px 10px rgba(0,0,0,0.06);
+        width:25%;
+    }
+
+    .explore-grid img{
+        width:100%;
+        max-height:120px;
+        object-fit:cover;
+        display:block;
+        margin-bottom:12px;
+    }
+
+    .explore-grid a{
+        color:purple;
+        font-weight:bold;
+        text-decoration:none;
+    }
+
+    .explore-grid a:visited{
+        color:purple;
+    }
+
+    .explore-grid a:hover{
+        color:lightseagreen;
+        text-decoration:underline;
+    }
+
+    .newsletter{
+        background:purple;
+        color:white;
+        padding:48px 20px;
+        text-align:center;
+    }
+
+    .newsletter h2{
+        margin:0 0 8px;
+        font-size:28px;
+    }
+
+    .newsletter p{
+        margin:0 auto 22px;
+        max-width:560px;
+        opacity:0.95;
+    }
+
+    .newsletter-form{
+        display:inline-block;
+        max-width:520px;
+        width:100%;
+    }
+
+    .newsletter-form input[type="email"]{
+        width:62%;
+        max-width:320px;
+        padding:12px 14px;
+        border:2px solid white;
+        font-size:15px;
+        box-sizing:border-box;
+        vertical-align:middle;
+    }
+
+    .newsletter-form input[type="submit"]{
+        width:34%;
+        max-width:160px;
+        padding:12px 14px;
+        background:lightseagreen;
+        color:white;
+        border:2px solid lightseagreen;
+        font-size:15px;
+        font-weight:bold;
+        cursor:pointer;
+        vertical-align:middle;
+    }
+
+    .newsletter-note{
+        display:block;
+        margin-top:14px;
+        font-size:13px;
+        opacity:0.85;
+    }
+
+    .site-footer{
+        background:#2d0a2d;
+        color:#eee;
+        padding:40px 20px 18px;
+    }
+
+    .footer-inner{
+        max-width:1100px;
+        margin:0 auto;
+    }
+
+    .footer-grid{
+        width:100%;
+        border-collapse:separate;
+        border-spacing:0 0;
+    }
+
+    .footer-grid td{
+        border:none;
+        vertical-align:top;
+        padding:10px 16px;
+        width:33.33%;
+        color:#ddd;
+    }
+
+    .footer-grid h3{
+        color:lightseagreen;
+        margin:0 0 12px;
+        font-size:18px;
+    }
+
+    .footer-grid p{
+        margin:0 0 10px;
+        font-size:14px;
+        line-height:1.6;
+    }
+
+    .footer-grid ul{
+        list-style:none;
+        margin:0;
+        padding:0;
+    }
+
+    .footer-grid li{
+        margin-bottom:8px;
+    }
+
+    .footer-grid a{
+        color:#eee;
+        text-decoration:none;
+        font-size:14px;
+    }
+
+    .footer-grid a:visited{
+        color:#eee;
+    }
+
+    .footer-grid a:hover{
+        color:lightseagreen;
+        text-decoration:underline;
+    }
+
+    .footer-bottom{
+        border-top:1px solid rgba(255,255,255,0.15);
+        margin-top:28px;
+        padding-top:16px;
+        text-align:center;
+        font-size:13px;
+        color:#bbb;
+    }
+
     @media screen and (max-width:768px){
 
         .header h1{
@@ -103,6 +410,36 @@
 
         input[type=text]{
             width:90%;
+        }
+
+        .feature-grid,
+        .action-list,
+        .explore-grid,
+        .footer-grid{
+            display:block;
+        }
+
+        .feature-grid td,
+        .action-list td,
+        .explore-grid td,
+        .footer-grid td{
+            display:block;
+            width:auto;
+            margin-bottom:14px;
+        }
+
+        .newsletter-form input[type="email"],
+        .newsletter-form input[type="submit"]{
+            width:100%;
+            max-width:100%;
+            margin:6px 0;
+            display:block;
+        }
+
+        .section-title,
+        .band h2,
+        .newsletter h2{
+            font-size:22px;
         }
     }
 </style>
@@ -142,13 +479,177 @@ aria-label="Search Website">
         <!--<td colspan = "3"rowspan="5"><p>Global warming refers to the long-term increase in Earth's average surface temperature due to human activities, primarily the emission of greenhouse gases like carbon dioxide and methane. This phenomenon leads to various environmental impacts, including rising sea levels, melting glaciers, more frequent and severe heatwaves, and changes in precipitation patterns. Scientists widely agree that human activities, particularly the burning of fossil fuels and deforestation, are the primary drivers of global warming. Addressing this issue requires concerted efforts to reduce greenhouse gas emissions, transition to renewable energy sources, and implement sustainable land-use practices. Failure to curb global warming could have devastating consequences for ecosystems, economies, and human well-being worldwide. It's crucial for individuals, communities, and governments to take proactive measures to mitigate and adapt to the challenges posed by climate change.</p></td>
         -->
 </table>
+
+<div class="intro-wrap">
 <img class = "img_dir" src = "image/global_warming.png" alt = "Illustration of global warming and climate change effects on Earth" title = "Global Warming Effect" height="400px"width="500px"loading="lazy"
 decoding="async">
-<p><i><b>Global warming</b></i> refers to the long-term increase in Earth's average surface temperature due to human activities, primarily the emission of greenhouse gases like carbon dioxide and methane. This phenomenon leads to various environmental impacts, including rising sea levels, melting glaciers, more frequent and severe heatwaves, and changes in precipitation patterns. Scientists widely agree that human activities, particularly the burning of fossil fuels and deforestation, are the primary drivers of global warming. Addressing this issue requires concerted efforts to reduce greenhouse gas emissions, transition to renewable energy sources, and implement sustainable land-use practices. Failure to curb global warming could have devastating consequences for ecosystems, economies, and human well-being worldwide. It's crucial for individuals, communities, and governments to take proactive measures to mitigate and adapt to the challenges posed by climate change.Global warming, caused by human activities like burning fossil fuels, leads to rising temperatures and environmental disruptions such as sea level rise and extreme weather events. Urgent action is needed to reduce greenhouse gas emissions, transition to renewable energy, and implement sustainable practices to mitigate its impacts on ecosystems and societies worldwide.
-    ChatGPT can make mistakes. Consider checking important information.Global warming, caused by human activities like burning fossil fuels, leads to rising temperatures and environmental disruptions such as sea level rise and extreme weather events. Urgent action is needed to reduce greenhouse gas emissions, transition to renewable energy, and implement sustainable practices to mitigate its impacts on ecosystems and societies worldwide.
-    ChatGPT can make mistakes. Consider checking important information.Global warming, caused by human activities like burning fossil fuels, leads to rising temperatures and environmental disruptions such as sea level rise and extreme weather events. Urgent action is needed to reduce greenhouse gas emissions, transition to renewable energy, and implement sustainable practices to mitigate its impacts on ecosystems and societies worldwide.
-    ChatGPT can make mistakes. Consider checking important information.
+<p><i><b>Global warming</b></i> refers to the long-term increase in Earth's average surface temperature due to human activities, primarily the emission of greenhouse gases like carbon dioxide and methane. This phenomenon leads to various environmental impacts, including rising sea levels, melting glaciers, more frequent and severe heatwaves, and changes in precipitation patterns. Scientists widely agree that human activities, particularly the burning of fossil fuels and deforestation, are the primary drivers of global warming. Addressing this issue requires concerted efforts to reduce greenhouse gas emissions, transition to renewable energy sources, and implement sustainable land-use practices. Failure to curb global warming could have devastating consequences for ecosystems, economies, and human well-being worldwide. It's crucial for individuals, communities, and governments to take proactive measures to mitigate and adapt to the challenges posed by climate change. Global warming, caused by human activities like burning fossil fuels, leads to rising temperatures and environmental disruptions such as sea level rise and extreme weather events. Urgent action is needed to reduce greenhouse gas emissions, transition to renewable energy, and implement sustainable practices to mitigate its impacts on ecosystems and societies worldwide.</p>
+<div class="clearfix"></div>
+</div>
 
-    </p>
+<!-- Causes -->
+<section class="section">
+    <h2 class="section-title">Causes of Global Warming</h2>
+    <p class="section-sub">Human activities are the main drivers behind rising global temperatures.</p>
+    <hr class="section-bar">
+    <table class="feature-grid">
+        <tr>
+            <td>
+                <img src="./image/purple.png" alt="Industrial emissions and air pollution" loading="lazy" decoding="async">
+                <h3>Fossil Fuel Burning</h3>
+                <p>Coal, oil, and gas used for electricity, transport, and industry release large amounts of carbon dioxide into the atmosphere, trapping heat around the Earth.</p>
+            </td>
+            <td>
+                <img src="./image/tree.png" alt="Deforestation and loss of trees" loading="lazy" decoding="async">
+                <h3>Deforestation</h3>
+                <p>Cutting down forests reduces nature’s ability to absorb CO<sub>2</sub>. Fewer trees mean more greenhouse gases remain in the air and temperatures continue to rise.</p>
+            </td>
+            <td>
+                <img src="./image/blue.png" alt="Industrial and agricultural activity" loading="lazy" decoding="async">
+                <h3>Industry & Agriculture</h3>
+                <p>Factories, livestock farming, and chemical fertilizers release methane and other greenhouse gases that intensify the greenhouse effect and climate change.</p>
+            </td>
+        </tr>
+    </table>
+</section>
+
+<!-- Effects -->
+<section class="section" style="background:#fff; max-width:none; padding-left:0; padding-right:0;">
+    <div style="max-width:1100px; margin:0 auto; padding:0 20px;">
+        <h2 class="section-title">Effects on Our Planet</h2>
+        <p class="section-sub">Global warming is already reshaping weather, oceans, and everyday life.</p>
+        <hr class="section-bar">
+        <table class="feature-grid">
+            <tr>
+                <td>
+                    <h3>Rising Sea Levels</h3>
+                    <p>Melting glaciers and warmer oceans cause sea levels to rise, threatening coastal cities, islands, and farming communities around the world.</p>
+                </td>
+                <td>
+                    <h3>Extreme Weather</h3>
+                    <p>Heatwaves, floods, droughts, and stronger storms are becoming more frequent, putting lives, homes, and food security at risk.</p>
+                </td>
+                <td>
+                    <h3>Loss of Biodiversity</h3>
+                    <p>Habitats are changing faster than many plants and animals can adapt, leading to species loss and weaker natural ecosystems.</p>
+                </td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<!-- Solutions band -->
+<section class="band">
+    <h2>Solutions for a Cooler Future</h2>
+    <p>We can slow global warming by cutting emissions, protecting forests, and choosing cleaner energy. Every action — from policy to personal habits — helps protect tomorrow.</p>
+    <a class="cta" href="form.html">Take Climate Survey</a>
+    <a class="cta" href="table.html">View Climate Data</a>
+</section>
+
+<!-- What you can do -->
+<section class="section">
+    <h2 class="section-title">What You Can Do</h2>
+    <p class="section-sub">Small daily choices create a powerful collective impact.</p>
+    <hr class="section-bar">
+    <table class="action-list">
+        <tr>
+            <td>
+                <h3>Save Energy at Home</h3>
+                <p>Switch off unused lights and devices, use energy-efficient bulbs, and reduce unnecessary air conditioning to lower your carbon footprint.</p>
+            </td>
+            <td>
+                <h3>Choose Greener Travel</h3>
+                <p>Walk, cycle, use public transport, or carpool when possible. Fewer private vehicle trips mean fewer greenhouse gas emissions.</p>
+            </td>
+        </tr>
+        <tr>
+            <td>
+                <h3>Plant & Protect Trees</h3>
+                <p>Support tree planting and protect local green spaces. Trees absorb carbon dioxide and keep communities cooler and healthier.</p>
+            </td>
+            <td>
+                <h3>Reduce, Reuse, Recycle</h3>
+                <p>Cut waste, reuse materials, and recycle properly. Less waste means less pollution and lower demand for energy-intensive production.</p>
+            </td>
+        </tr>
+    </table>
+</section>
+
+<!-- Explore more -->
+<section class="section" style="background:#fff; max-width:none; padding-left:0; padding-right:0;">
+    <div style="max-width:1100px; margin:0 auto; padding:0 20px;">
+        <h2 class="section-title">Explore Our Portal</h2>
+        <p class="section-sub">Learn more through news, data, galleries, and community action.</p>
+        <hr class="section-bar">
+        <table class="explore-grid">
+            <tr>
+                <td>
+                    <img src="./image/garden.png" alt="Environmental gallery preview" loading="lazy" decoding="async">
+                    <a href="image.html">Environmental Gallery</a>
+                </td>
+                <td>
+                    <img src="./image/yello.png" alt="Climate news preview" loading="lazy" decoding="async">
+                    <a href="newsportal.html">Climate News</a>
+                </td>
+                <td>
+                    <img src="./image/whitish.png" alt="Climate survey preview" loading="lazy" decoding="async">
+                    <a href="form.html">Climate Survey</a>
+                </td>
+                <td>
+                    <img src="./image/butterfly.png" alt="Contact us preview" loading="lazy" decoding="async">
+                    <a href="contact.html">Contact Us</a>
+                </td>
+            </tr>
+        </table>
+    </div>
+</section>
+
+<!-- Newsletter -->
+<section class="newsletter" id="newsletter">
+    <h2>Stay Informed — Join Our Newsletter</h2>
+    <p>Get monthly updates on climate news, practical tips, and ways to take action for a healthier planet.</p>
+    <form class="newsletter-form" action="#" method="post" onsubmit="alert('Thank you for subscribing to our climate newsletter!'); return false;">
+        <label for="newsletter-email" style="display:none;">Email address</label>
+        <input type="email" id="newsletter-email" name="email" placeholder="Enter your email address" required aria-label="Email address">
+        <input type="submit" value="Subscribe">
+        <span class="newsletter-note">We respect your privacy. No spam — only meaningful climate updates.</span>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer class="site-footer">
+    <div class="footer-inner">
+        <table class="footer-grid">
+            <tr>
+                <td>
+                    <h3>About the Portal</h3>
+                    <p>The Global Warming Awareness & Information Portal helps people understand climate change, its causes and effects, and practical solutions for a sustainable future.</p>
+                    <p><i>Learn Today, Protect Tomorrow</i></p>
+                </td>
+                <td>
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="form.html">Climate Survey</a></li>
+                        <li><a href="table.html">Climate Data</a></li>
+                        <li><a href="newsportal.html">Climate News</a></li>
+                        <li><a href="image.html">Environmental Gallery</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </td>
+                <td>
+                    <h3>Get Involved</h3>
+                    <p>Share this portal with friends and family. Awareness is the first step toward real climate action.</p>
+                    <p>Email: <a href="mailto:info@globalwarmingawareness.com">info@globalwarmingawareness.com</a></p>
+                    <p><a href="#newsletter">Subscribe to Newsletter</a></p>
+                </td>
+            </tr>
+        </table>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Global Warming Awareness & Information Portal. All rights reserved.</p>
+        </div>
+    </div>
+</footer>
+
 </body>
 </html>
